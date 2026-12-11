@@ -2,6 +2,8 @@
 
 ![Python 3.12.10 · PyTorch 2.12.1 · CUDA 12.6](docs/brand/stack.svg)
 
+[TeaSmart (teasmart.id.vn)](https://teasmart.id.vn) là đồ án tốt nghiệp về thương mại điện tử chè Thái Nguyên tích hợp AI, do **Ngô Quang Mạnh**, sinh viên **Trường Đại học Công nghệ Thông tin và Truyền thông – Đại học Thái Nguyên (ICTU)**, phát triển. Hệ thống hỗ trợ mua sắm chè trực tuyến, khám phá vùng chè và hợp tác xã, tư vấn khẩu vị qua chatbot và TasteFinder, gợi ý sản phẩm cá nhân hóa và nhận diện sâu bệnh lá chè qua ảnh, video.
+
 Mô hình MobileNetV2 phân loại một ảnh lá chè vào một trong bảy nhóm tình trạng. Trên 530 ảnh Test, checkpoint được chọn bằng Validation dự đoán đúng **454 ảnh (85,66%)**, với **Macro-F1 82,55%**. Kho này chứa mã và hồ sơ thực nghiệm phục vụ đồ án và bài viết *Phân loại bảy nhóm tình trạng lá chè bằng học chuyển giao với mạng MobileNetV2*.
 
 [Website React](https://github.com/BigBoss1208/TeaSmart-FE) · [Spring Boot và FastAPI](https://github.com/BigBoss1208/TeaSmart-Be) · [Manifest checkpoint](MODEL_ARTIFACTS.json)
