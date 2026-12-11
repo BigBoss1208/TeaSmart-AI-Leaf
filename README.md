@@ -77,6 +77,8 @@ Trong 76 ảnh dự đoán sai, 11 ảnh Brown Blight được xếp vào Tea al
 
 Ngô Quang Mạnh · Đồ án tốt nghiệp TeaSmart · Trường Đại học Công nghệ Thông tin và Truyền thông, Đại học Thái Nguyên.
 
+Thông tin liên hệ của tác giả có tại [mục Thông tin đồ án trong README TeaSmart-FE](https://github.com/BigBoss1208/TeaSmart-FE/blob/main/README.md#thông-tin-đồ-án).
+
 - rohithdraj810-gmail-com, *My First Project Dataset*, Roboflow Universe, 2026, CC BY 4.0. [Trang dataset](https://universe.roboflow.com/rohithdraj810-gmail-com/my-first-project-yklen).
 - Sandler và cộng sự, *MobileNetV2: Inverted Residuals and Linear Bottlenecks*, CVPR 2018. [Bài báo kiến trúc](https://openaccess.thecvf.com/content_cvpr_2018/html/Sandler_MobileNetV2_Inverted_Residuals_CVPR_2018_paper.html).
 - [Torchvision MobileNetV2](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v2.html).
